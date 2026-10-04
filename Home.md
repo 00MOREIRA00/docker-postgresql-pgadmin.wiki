@@ -8,9 +8,9 @@ O [README](https://github.com/00MOREIRA00/docker-postgresql-pgadmin#readme) expl
  
 | Página | Conteúdo |
 |--------|----------|
-| [[Histórico de versões|Histórico-de-versões]] | Linha do tempo com todas as versões |
-| [[v0.1.0 — Versão original|v0.1.0-Versão-original]] | O ponto de partida: como o projeto era |
-| [[v0.2.0 — Correções da base|v0.2.0-Correções-da-base]] | Revisão do compose: problemas encontrados e como foram resolvidos |
+| [Histórico de versões](Histórico-de-versões) | Linha do tempo com todas as versões |
+| [v0.1.0 — Versão original](v0.1.0-Versão-original) | O ponto de partida: como o projeto era |
+| [v0.2.0 — Correções da base](v0.2.0-Correções-da-base) | Revisão do compose: problemas encontrados e como foram resolvidos |
  
 ## Documentação técnica (no repositório)
  
